@@ -1,0 +1,204 @@
+.form{
+  
+    background-color: rgb(249, 250, 250);
+    color: #050000;
+    padding: 60px;
+    width: 350px;
+    display: 
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.form1{
+  
+    background-color: white(240, 243, 245);
+    padding: 200px;
+    width: 200px;
+    display: 
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.formcontrol{
+    background-color: rgb(211, 218, 221);
+    color: #f3f3f3;
+    border-radius: 80px;
+    padding: 6px;
+}
+.form2{
+
+    background-color: white(227, 227, 220);
+    color: #efefe8;
+    padding: 70px;
+    width: 500px;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.formcontrol1{
+    background-color: rgb(235, 234, 238);
+    color: #000000;
+    border-radius: 20px;
+    padding: 2%;
+}
+.studenttable{
+    border: 3px solid #f3f1bb;
+    background-color: rgb(244, 246, 247);
+    color: black;
+    padding: 80px;
+    width: 100%;
+    
+}
+.tableh{
+    border:1px solid #000000;
+    padding: 10px;
+    text-align: center;
+    text-transform: capitalize;
+
+}
+.tabled{
+    background-color: rgb(246, 245, 241);
+    border:1px solid ;
+    padding: 10px;
+    text-align: center;
+        text-transform: capitalize;
+
+}
+
+.styled-table thead tr {
+  background-color: #809b97;
+  color: #ffffff;
+  text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+  border: 1px solid #dddddd;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #dddddd;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+  background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+.main1{
+    background-image: url('Blood\ orange.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ 
+.main2{
+    background-image: url('Blood\ orange.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.main3{
+    background-image: url('fruit.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.login{
+  background-color: rgb(40, 40, 176);
+  font-size: 20px;
+  color: #f9f6f6;
+}
+.h2{
+  color: #ebf2f1;
+  font-size: 45px;
+}
+.h4{
+  color: #efe7e7;
+  font-size: 40px;
+}
+.categorybtn{
+  background-color: rgb(12, 12, 166);
+  color: #e4dede;
+}
+.addbtm{
+  background-color: rgb(212, 212, 13);
+  color: #140303;
+}
+.font{
+  color: #dddddd
+  text-decoration underline;
+}
+.input-style{
+    background-color: rgb(247, 246, 249);
+    color: #050000;
+    border-radius: 20px;
+    padding: 2%;
+}
+ 
+.fontstyle{
+  color: white;
+  font: 45px;
+}
+ 
+ .text-body {
+ font-size: .9em;
+ padding-bottom: 10px;
+}
+.text-title {
+ font-weight: 900;
+ font-size: 1.2em;
+ line-height: 1.5;
+}
+ /* From Uiverse.io by Ali-Tahmazi99 */ 
+/* From uiverse.io by @Ali-Tahmazi99 */
+button {
+ display: inline-block;
+ width: 150px;
+ height: 50px;
+ border-radius: 10px;
+ border: 1px solid #03045e;
+ position: relative;
+ overflow: hidden;
+ transition: all 0.5s ease-in;
+ z-index: 1;
+}
+
+button::before,
+button::after {
+ content: '';
+ position: absolute;
+ top: 0;
+ width: 0;
+ height: 100%;
+ transform: skew(15deg);
+ transition: all 0.5s;
+ overflow: hidden;
+ z-index: -1;
+}
+
+button::before {
+ left: -10px;
+ background: #240046;
+}
+
+button::after {
+ right: -10px;
+ background: #5a189a;
+}
+
+button:hover::before,
+button:hover::after {
+ width: 58%;
+}
+
+button:hover span {
+ color: #e0aaff;
+ transition: 0.3s;
+}
+
+button span {
+ color: #03045e;
+ font-size: 18px;
+ transition: all 0.3s ease-in;
+}
