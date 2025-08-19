@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="main.js"></script>
+    <title>Age Calculator</title>
+    <style>
+        body {
+            background: linear-gradient(90deg, cyan, #0998e5);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .calculator {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            height: 100vh;
+            width: 300px;
+            height: 300px;
+            background-color: white;
+            padding: 10px;
+            font-size: large;
+            border-radius: 4px;
+            box-shadow: 2px 1px 0px gray;
+
+        }
+
+        .calculator input {
+            padding: 7px;
+            width: 200px;
+            text-align: center;
+            font-size: large;
+            font: bold;
+            border-radius: 3px;
+            border: 1px solid gray;
+            box-shadow: 2px 1px 0px gray;
+
+        }
+
+        button {
+            padding: 11px;
+            border-radius: 3px;
+            background-color: #0ba3f5;
+            color: white;
+            box-shadow: 1px 1px 0px #0ba3f5;
+            border: none;
+            cursor: pointer;
+
+            &:hover {
+                box-shadow: 2px 3px 3px #0ba3f5;
+
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="calculator">
+        <h1>Age Calculator</h1>
+        <label for="dob">Enter your Date of Birth:</label>
+        <input type="date" id="dob">
+        <button onclick="calculateage()">Calculate Age</button>
+
+        <h3 id="result"></h3>
+
+    </div>
+    <footer>
+        &copy;mohamed shalim 2024
+    </footer>
+    <script>
+        function calculateage() {
+            const dob = document.getElementById("dob").value;
+            if (dob) {
+                var birthdate = new Date(dob);
+                var todaydate = new Date();
+                var subyear = todaydate.getFullYear() - birthdate.getFullYear();
+                var submonth = todaydate.getMonth() - birthdate.getMonth();
+                var subdate = todaydate.getDate() - birthdate.getDate();
+                if (submonth < 0 || subdate < 0) {
+                    subyear--;
+                }
+                document.getElementById("result").innerHTML = `YOUR AGE IS :${subyear}`;
+                result.style.color = "green"
+            }
+            else {
+                document.getElementById("result").innerHTML = "INVALID DATE OF BIRTH";
+                result.style.color = "red"
+
+            }
+        }
+    </script>
+</body>
+
+</html>
